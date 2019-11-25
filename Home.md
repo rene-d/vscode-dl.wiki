@@ -3,8 +3,10 @@ Welcome to the vscode-dl wiki!
 for Alpine remote container:
 `apk add libgcc libstdc++`
 
-`wget https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-x64/stable`
-`wget https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-armhf/stable`
+```bash
+wget https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-x64/stable
+wget https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-armhf/stable
+```
 
 | Version | COMMIT_ID |
 | ------- | --------- |
