@@ -15,10 +15,11 @@ wget https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-armhf
 
 
 Download links
-https://update.code.visualstudio.com/latest/win32-x64-user/stable
-https://update.code.visualstudio.com/latest/win32-x64/stable
-https://update.code.visualstudio.com/latest/win32-x64-archive/stable
-https://update.code.visualstudio.com/latest/linux-deb-x64/stable
-https://update.code.visualstudio.com/latest/linux-rpm-x64/stable
-https://update.code.visualstudio.com/latest/linux-x64/stable
-https://update.code.visualstudio.com/latest/darwin/stable
+* https://update.code.visualstudio.com/latest/win32-x64-user/stable
+* https://update.code.visualstudio.com/latest/win32-x64/stable
+* https://update.code.visualstudio.com/latest/win32-x64-archive/stable
+* https://update.code.visualstudio.com/latest/linux-deb-x64/stable
+* https://update.code.visualstudio.com/latest/linux-rpm-x64/stable
+* https://update.code.visualstudio.com/latest/linux-x64/stable
+* https://update.code.visualstudio.com/latest/darwin/stable
+
