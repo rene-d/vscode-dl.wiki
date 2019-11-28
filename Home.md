@@ -9,7 +9,6 @@ wget https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-alpin
 
 | Version | COMMIT_ID |
 | ------- | --------- |
-| latest  | |
 | 1.40.1  | 8795a9889db74563ddd43eb0a897a2384129a619 |
 
 Download links:
@@ -25,3 +24,6 @@ Server:
 * https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-x64/stable
 * https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-armhf/stable
 * https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-alpine/stable
+
+* https://update.code.visualstudio.com/commit:${COMMIT_ID}/server-linux-arm64/insider
+
